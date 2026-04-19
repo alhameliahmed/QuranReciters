@@ -14,7 +14,7 @@ export const siteConfig = {
   /** Can match supportEmail if you use one inbox */
   privacyEmail: 'ahmed.a.kulaib@gmail.com',
   /** Public URL of this site (no trailing slash), for policy wording */
-  siteUrl: 'https://example.com',
+  siteUrl: 'https://quran-reciters-mocha.vercel.app',
   /** Shown at the top of the privacy policy */
   privacyEffectiveDate: 'April 19, 2026',
 }
